@@ -1,0 +1,3 @@
+# **Welcome to the hackathon67 wiki!**
+
+The theme of the Hackathon is **holistic network management through automation**.  Proposals of hacks will be solicited from registrants and published prior to NANOG 67 to allow the forming of teams of 1-6 individuals to work on hacks. And several example hacks will be available for inspiration.  A standardized hacking environment for prototyping will be provided or teams are welcome to use their own computing resources.  At the end of the hack the teams will be given the chance to briefly present their ideas and hacks and judges will award token prizes to the top 3 teams.
