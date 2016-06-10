@@ -26,16 +26,27 @@ All of this has been pre-staged to each group's VPS and you can also find the co
 
 To destroy the example data and re-create it, run:  `~/hackathon/dbsetup.sh`.  In that shell script, you will find the full database schema too.  You will also see a Python script of `staging.py` but running that directly is not needed to re-build the example - tt will be called by the shell script above.
 
-## Diving into mini-fbnet's DB structure
+### Diving into mini-fbnet's DB structure
 The example uses a MySQL database named "hackathon", which has a structure described best by the diagram below:
 ![](https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.002.jpeg)
 
 Not shown, there's also a table named "circuits" which allows us to model the physical connections between two network devices.  Entries into the "circuits" table represent a physical interface on each end using the A/Z endpoint terminology.
 
 
-## The Pre-staged Network Topology
+### The Pre-staged Network Topology
 The pre-staged network consists of two datacenters ("atn" and "frc") with two clusters each.  A cluster here is simply a logical unit to associate a number of racks (rack switches) and their aggregation layer (cluster switches).  In the examples staged, we have 4 x cluster switches and 128 x rack switches per cluster.  The currently staged data does not connect either cluster / datacenter together though :-)!
 ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
 
 In the screen shot below, we can see a view into the db-level association of the network links connecting rack switches to cluster switches.
 ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/Screen%20Shot%202016-06-10%20at%2012.58.28%20PM.png)
+
+
+### The API for mini-fbnet (topology_manager.py)
+While native SQL is used to manage the data, an API was built to provide a friendly Python interface through the library named `topology_manager.py`.
+
+### TopologyManager
+* environment_name (a string, which is "lab" for the hackathon)
+
+#### add_environment
+* name (a string, such as "lab")
+* description (a string)
