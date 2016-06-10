@@ -37,6 +37,4 @@ Not shown, there's also a table named "circuits" which allows us to model the ph
 The pre-staged network consists of two datacenters ("atn" and "frc") with two clusters each.  A cluster here is simply a logical unit to associate a number of racks (rack switches) and their aggregation layer (cluster switches).  In the examples staged, we have 4 x cluster switches and 128 x rack switches per cluster.  The currently staged data does not connect either cluster / datacenter together though :-)!
 
 ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
-
-In the screen shot below, we can see a view into the db-level association of our rack switch <> cluster switch uplinks:
-![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/Screen%20Shot%202016-06-10%20at%2012.58.28%20PM.png)
+In the screen shot below, we can see a view into the db-level association of the network links connecting rack switches to cluster switches:  ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/Screen%20Shot%202016-06-10%20at%2012.58.28%20PM.png)
