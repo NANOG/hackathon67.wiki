@@ -21,6 +21,8 @@ To access the VPS, connect using SSH and the credentials provided. Each VPS runs
 
 On the VPS, we have built a mini clone to a system known as "FBNet", a network topology database used by Facebook's networking team. The version found on the VPS was created from scratch for the hack, so it should be easily approachable by both new and seasoned coders alike!
 
+You will find the example code in ~/hackathon/, along with data pre-loaded to the current instance of MySQL server. To see the pre-loaded data, type "mysql" on your shell. This is an alias to "mysql -u -p", dropping you into a MySQL shell. Once in that, type "use hackathon;" use standard SQL commands such as "select * from devices" to see the pre-loaded data. Should you need to reset the database and pre-loaded data, simply run "dbsetup.sh" from the "hackathon" directory. The full SQL schema can be found in that shell script too!
+
 The example uses a MySQL database named "hackathon". We have a simple table structure of:
 * environments (production, lab, ...)
 * &nbsp;&nbsp; locations  (datacenters)
@@ -28,9 +30,8 @@ The example uses a MySQL database named "hackathon". We have a simple table stru
 * &nbsp;&nbsp;&nbsp; interfaces
 * &nbsp;&nbsp; circuits (describing the physical-layer connectivity between two "interfaces")
 
-of "devices", "locations", "interfaces", and "circuits". While the first few sound obvious, the secret sauce to FB's automation abilities lie in the level of detail modeled on the "circuit" level. When you are able to model fully L2 and L3, many more doors of possibility open! Back to this though, the "circuits" table represents only physical L2 connections. We will describe L3 separately.
-
-You will find the example in ~/hackathon/, along with data pre-loaded to the current instance of MySQL server. To see the pre-loaded data, type "mysql" on your shell. This is an alias to "mysql -u -p", dropping you into a MySQL shell. Once in that, type "use hackathon;" use standard SQL commands such as "select * from devices" to see the pre-loaded data. Should you need to reset the database and pre-loaded data, simply run "dbsetup.sh" from the "hackathon" directory. The full SQL schema can be found in that shell script too!
+Here's a diagram showing the data being described by those tables:
+![](https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.002.jpeg)
 
 
 ## The Pre-staged Network Topology
