@@ -14,12 +14,21 @@ Each group will have a Virtual Private Server (VPS) assigned to collaborate on f
 
 The VPS will be running Ubuntu 14.04 LTS Server with current versions of Python, GoLang, and Perl installed. MySQL server is also installed with appropriate Python modules for database access.
 
-To access the VPS, connect using SSH and the credentials provided. Each VPS runs a local "mosh-server" as well which provides a more reliable SSH-connection for use across un-predicatble network connections. See mosh.mit.edu for more detail and to grab a free client. If you have trouble connecting to the VPS via Mosh, note that Mosh uses UDP over non-standard ports -- so it may be blocked by your corporate VPN.
-What is the Lab Environment?
+To access the VPS, connect using SSH and the credentials provided. Each VPS runs a local "mosh-server" as well which provides a more reliable SSH-connection for use across unpredictable network connections. See mosh.mit.edu for more detail and to grab a free client. If you have trouble connecting with Mosh, note that it runs over UDP using non-standard ports.
 
-On the VPS, we have built a mini clone to a system known as "FBNet", a network topology database used by Facebook's networking team. The version built in the VPS was created from scratch for the hack, so it should be easily approachable by both new and seasoned coders alike.
 
-The example provided uses a traditional MySQL database (named "hackathon"). We have a simple table structure of "devices", "locations", "interfaces", and "circuits". While the first few sound obvious, the secret sauce to FB's automation abilities lie in the level of detail modeled on the "circuit" level. When you are able to model fully L2 and L3, many more doors of possibility open! Back to this though, the "circuits" table represents only physical L2 connections. We will describe L3 separately.
+## What is the Lab Environment?
+
+On the VPS, we have built a mini clone to a system known as "FBNet", a network topology database used by Facebook's networking team. The version found on the VPS was created from scratch for the hack, so it should be easily approachable by both new and seasoned coders alike!
+
+The example uses a MySQL database named "hackathon". We have a simple table structure of:
+* environments (production, lab, ...)
+** locations  (datacenters)
+** devices
+*** interfaces
+** circuits (describing the physical-layer connectivity between two "interfaces")
+
+of "devices", "locations", "interfaces", and "circuits". While the first few sound obvious, the secret sauce to FB's automation abilities lie in the level of detail modeled on the "circuit" level. When you are able to model fully L2 and L3, many more doors of possibility open! Back to this though, the "circuits" table represents only physical L2 connections. We will describe L3 separately.
 
 You will find the example in ~/hackathon/, along with data pre-loaded to the current instance of MySQL server. To see the pre-loaded data, type "mysql" on your shell. This is an alias to "mysql -u -p", dropping you into a MySQL shell. Once in that, type "use hackathon;" use standard SQL commands such as "select * from devices" to see the pre-loaded data. Should you need to reset the database and pre-loaded data, simply run "dbsetup.sh" from the "hackathon" directory. The full SQL schema can be found in that shell script too!
 
@@ -29,8 +38,3 @@ The pre-staged network consists of two datacenters ("atn" and "frc") with two cl
 
 ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
 
-The above is "modeled" in our database using these SQL tables:
-* locations  (datacenters)
-* devices
-* interfaces
-* circuits (describing the physical-layer connectivity between two "interfaces")
