@@ -5,7 +5,7 @@ This wiki serves as the home for resources & documentation for NANOG 67's Hackat
 
 ## Theme
 
-The hackathon's theme is focused on "building a source of truth". In the world of automation, we have many possiblities and one road block that will hinder your level of automation is where the source of truth lies for device configurations. Is it on the device themselves? Is it stored in a text file elswhere and pushed? Is it modeled in a database and rendered during build?
+The hackathon's theme is focused on "building a source of truth" for your network. In the world of network automation, we have many possibilities and one road block that may hinder your level of automation is where the source of truth lies for device configurations. Is it on the device themselves? Is it stored in a text file elsewhere and pushed? Is it modeled in a database and rendered during build?
 
 
 ## Getting Started with the Virtual Private Server (VPS)
@@ -25,6 +25,12 @@ You will find the example in ~/hackathon/, along with data pre-loaded to the cur
 
 
 ## The Pre-staged Network Topology
+The pre-staged network consists of two datacenters ("atn" and "frc") with two clusters each.  A cluster here is simply a logical unit to associate a number of racks (rack switches) and their aggregation layer (cluster switches).  In the examples staged, we have 4 x cluster switches and 128 x rack switches per cluster.  The currently staged data does not connect either cluster / datacenter together though :-)!
 
-The database has been pre-staged using the script "dbsetup.sh", which builds a network topology of two datacenters with one cluster each. Each "cluster" contains 128 rack switches and 4 cluster switches. Drawling below illustrates one cluster --
-![](https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
+![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
+
+The above is "modeled" in our database using these SQL tables:
+* locations  (datacenters)
+* devices
+* interfaces
+* circuits (describing the physical-layer connectivity between two "interfaces")
