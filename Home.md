@@ -23,10 +23,10 @@ On the VPS, we have built a mini clone to a system known as "FBNet", a network t
 
 The example uses a MySQL database named "hackathon". We have a simple table structure of:
 * environments (production, lab, ...)
-** locations  (datacenters)
-** devices
-*** interfaces
-** circuits (describing the physical-layer connectivity between two "interfaces")
+* &nbsp; locations  (datacenters)
+* &nbsp; devices
+* &nbsp;&nbsp; interfaces
+* &nbsp; circuits (describing the physical-layer connectivity between two "interfaces")
 
 of "devices", "locations", "interfaces", and "circuits". While the first few sound obvious, the secret sauce to FB's automation abilities lie in the level of detail modeled on the "circuit" level. When you are able to model fully L2 and L3, many more doors of possibility open! Back to this though, the "circuits" table represents only physical L2 connections. We will describe L3 separately.
 
