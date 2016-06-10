@@ -39,3 +39,28 @@ The pre-staged network consists of two datacenters ("atn" and "frc") with two cl
 
 ![]( https://raw.githubusercontent.com/NANOG/hackathon67/master/_wiki_assets/FBNetLab_Overview.001.jpeg)
 
+`mysql> select a_side_interface_id,  a_side_description, z_side_interface_id, z_side_description from circuits limit 20;`
+`+---------------------+---------------------------------+---------------------+-----------------------------------+`
+`| a_side_interface_id | a_side_description              | z_side_interface_id | z_side_description                |`
+`+---------------------+---------------------------------+---------------------+-----------------------------------+`
+`|                   1 | csw01.01.atn.example.com:Eth1/1 |                 813 | rsw001.01.atn.example.com:Eth1/45 |`
+`|                 577 | csw04.01.atn.example.com:Eth1/1 |                 814 | rsw001.01.atn.example.com:Eth1/46 |`
+`|                 385 | csw03.01.atn.example.com:Eth1/1 |                 815 | rsw001.01.atn.example.com:Eth1/47 |`
+`|                 193 | csw02.01.atn.example.com:Eth1/1 |                 816 | rsw001.01.atn.example.com:Eth1/48 |`
+`|                   2 | csw01.01.atn.example.com:Eth1/2 |                 861 | rsw002.01.atn.example.com:Eth1/45 |`
+`|                 578 | csw04.01.atn.example.com:Eth1/2 |                 862 | rsw002.01.atn.example.com:Eth1/46 |`
+`|                 386 | csw03.01.atn.example.com:Eth1/2 |                 863 | rsw002.01.atn.example.com:Eth1/47 |`
+`|                 194 | csw02.01.atn.example.com:Eth1/2 |                 864 | rsw002.01.atn.example.com:Eth1/48 |`
+`|                   3 | csw01.01.atn.example.com:Eth1/3 |                 909 | rsw003.01.atn.example.com:Eth1/45 |`
+`|                 579 | csw04.01.atn.example.com:Eth1/3 |                 910 | rsw003.01.atn.example.com:Eth1/46 |`
+`|                 387 | csw03.01.atn.example.com:Eth1/3 |                 911 | rsw003.01.atn.example.com:Eth1/47 |`
+`|                 195 | csw02.01.atn.example.com:Eth1/3 |                 912 | rsw003.01.atn.example.com:Eth1/48 |`
+`|                   4 | csw01.01.atn.example.com:Eth1/4 |                 957 | rsw004.01.atn.example.com:Eth1/45 |`
+`|                 580 | csw04.01.atn.example.com:Eth1/4 |                 958 | rsw004.01.atn.example.com:Eth1/46 |`
+`|                 388 | csw03.01.atn.example.com:Eth1/4 |                 959 | rsw004.01.atn.example.com:Eth1/47 |`
+`|                 196 | csw02.01.atn.example.com:Eth1/4 |                 960 | rsw004.01.atn.example.com:Eth1/48 |`
+`|                   5 | csw01.01.atn.example.com:Eth1/5 |                1005 | rsw005.01.atn.example.com:Eth1/45 |`
+`|                 581 | csw04.01.atn.example.com:Eth1/5 |                1006 | rsw005.01.atn.example.com:Eth1/46 |`
+`|                 389 | csw03.01.atn.example.com:Eth1/5 |                1007 | rsw005.01.atn.example.com:Eth1/47 |`
+`|                 197 | csw02.01.atn.example.com:Eth1/5 |                1008 | rsw005.01.atn.example.com:Eth1/48 |`
+`+---------------------+---------------------------------+---------------------+-----------------------------------+`
