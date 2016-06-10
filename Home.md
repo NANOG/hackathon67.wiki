@@ -43,10 +43,3 @@ In the screen shot below, we can see a view into the db-level association of the
 
 ### The API for mini-fbnet (topology_manager.py)
 While native SQL is used to manage the data, an API was built to provide a friendly Python interface through the library named `topology_manager.py`.
-
-### TopologyManager
-* environment_name (a string, which is "lab" for the hackathon)
-
-#### add_environment
-* name (a string, such as "lab")
-* description (a string)
