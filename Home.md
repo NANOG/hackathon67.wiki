@@ -22,7 +22,7 @@ To plant a seed, we've started one "hack" in advance centered on this theme.  Ou
 
 **mini-fbnet** is based on a MySQL database and Python code.  The Python code manipulates data through the database using simple SQL queries and the MySQL Python "connector" library found on [https://dev.mysql.com/downloads/connector/python/](https://dev.mysql.com/downloads/connector/python/).
 
-All of this has been pre-staged to each group's VPS and you can also find the code for "mini-fbnet" on https://drive.google.com/open?id=0BweIzzj21fzEcUtjVlRfajRtOWs.  On the VPS, you will find the example code in `~/hackathon/`, along with data pre-loaded onto the database named `hackathon` on the locally running instance of MySQL server. To see the pre-loaded data, type `mysql` on your shell. This is an alias to "`mysql -u -p`", dropping you into a MySQL shell. Once in that, type `use hackathon;` and use standard SQL commands such as `select * from devices;` to view what's already staged.
+All of this has been pre-staged to each group's VPS.  On the VPS, you will find the example code in `~/hackathon/`, along with data pre-loaded onto the database named `hackathon` on the locally running instance of MySQL server. To see the pre-loaded data, type `mysql` on your shell. This is an alias to "`mysql -u -p`", dropping you into a MySQL shell. Once in that, type `use hackathon;` and use standard SQL commands such as `select * from devices;` to view what's already staged.
 
 To destroy the example data and re-create it, run:  `~/hackathon/dbsetup.sh`.  In that shell script, you will find the full database schema too.  You will also see a Python script of `staging.py` but running that directly is not needed to re-build the example - tt will be called by the shell script above.
 
