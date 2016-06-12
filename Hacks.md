@@ -36,4 +36,7 @@ Besides editing the Ruby code, it is also possible to embed NicInfo into other c
 5. Apparently [the .deb file for NicInfo does not work](https://github.com/arineng/nicinfo/issues/16). Fixing this would be a help.
 6. Believe it or not, NicInfo does not have a Rake file. The addition of even a basic Rake file to run the tests would be helpful.
 
+
+# GitHub Pull request Instructions
+https://help.github.com/articles/using-pull-requests/
  
