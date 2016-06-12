@@ -1,5 +1,22 @@
 Please edit this page to submit your hack proposal.
 
+# takeoff
+
+The idea behind takeoff is to verify device state prior to bringing into, or returning a device to service. Thinking provisioning or post maintenance. The idea is to create a unittest like interaction with a device to verify that everything is up as expected. For example:
+
+1. Verify interface state - are they up? Free from errors?
+1. Is BGP up and peering correctly?
+1. Are the linecards up and healthy
+1. Are the power supplies online and healthy?
+1. Are there any bad syslog messages?
+1. Can we ping the box?
+1. WISHLIST: If we send traffic through it, does it pass (maybe something crazy like netnorad against it?) static lsps etc...
+ 
+
+contacts: chris woodfield: https://www.facebook.com/cwoodfield, peter hoose: https://www.facebook.com/phoose
+fb group: https://www.facebook.com/groups/1744539052453086/
+
+
 # NicInfo Hacking
 
 NicInfo is an open source, command-line RDAP client. RDAP, the Registration Data Access Protocol, is a REST/JSON-based replacement for Whois, standardized by the IETF in 2015. There are several RFCs for RDAP, but the two that you really need to read are [RFC 7482](https://tools.ietf.org/html/rfc7482), describing how to query an RDAP service, and [RFC 7483](https://tools.ietf.org/html/rfc7483), which shows the JSON responses.
