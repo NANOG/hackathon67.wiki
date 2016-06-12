@@ -12,7 +12,7 @@ Besides editing the Ruby code, it is also possible to embed NicInfo into other c
 
 **Possible Hacks** Any idea is welcome, but here are a couple to help get the juices going.
 
-1. Take the hops listed in a traceroute, and lookup the network containing network via RDAP. One possible way to implement this would be to use the [Ruby NMAP gem](http://www.rubydoc.info/gems/ruby-nmap/Nmap/Traceroute).
+1. Take the hops listed in a traceroute, and lookup the network containing network via RDAP. One possible way to implement this would be to use the [Ruby NMAP gem](http://www.rubydoc.info/gems/ruby-nmap/Nmap/Traceroute). A pure, though rough, pure-Ruby implementation of traceroute can be found [here](https://code.google.com/archive/p/rubyroute/source/default/source).
 2. The RIPEStat service as a [REST/JSON API](https://stat.ripe.net/docs/data_api) that has useful queries that could be used to add additional features to NicInfo. One such idea is to lookup a client's own IP address, and then query RDAP for the containing network.
 3. Integration with a local router. Some routers have REST APIs (see http://www.cisco.com/c/en/us/td/docs/routers/csr1000/software/restapi/restapi.html). Or scripts that log into the routers could invoke NicInfo. One possible idea is to find the registration information for an AS that is the origin of a particular route.
 4. Convert network ranges to CIDR. [This GitHub issue](https://github.com/arineng/nicinfo/issues/14) is a request to show networks by CIDR instead of just ranges. The trick to this one is to remember that not all network registrations fall neatly on a single CIDR boundary, and therefore might have to be broken up into multiple CIDR blocks.
